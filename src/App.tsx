@@ -1,0 +1,9 @@
+import ListGroup  from "./components/ListGroup";  
+
+function App() {
+  let items = ["New York", "San Francisco", "Tokyo", "London"];
+  const handleSelectItem = (item: string) => console.log(item);
+  return <div><ListGroup items={items} heading="city" onSelectItem={handleSelectItem}/></div>
+}
+
+export default App;
